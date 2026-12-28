@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f1eb" />
+  <title>Mira — Your AI Companion</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">m</div><span>mira</span></div>
+      <button class="new-chat" id="newChat">＋ <span>New conversation</span></button>
+      <div class="side-label">YOUR SPACE</div>
+      <div class="side-note">A little space to think, talk, and be yourself.</div>
+      <div class="sidebar-bottom">
+        <div class="mini-avatar">M</div>
+        <div><strong>Mira</strong><small>Your AI companion</small></div>
+        <span class="online-dot"></span>
+      </div>
+    </aside>
+
+    <section class="chat-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">m</span> mira</div>
+        <div class="top-status"><span class="online-dot"></span> Here with you</div>
+        <button class="clear-button" id="clearChat" title="Clear conversation">Clear chat</button>
+      </header>
+
+      <div class="conversation" id="conversation">
+        <div class="welcome" id="welcome">
+          <div class="portrait">M<span class="portrait-spark">✦</span></div>
+          <div class="eyebrow">A NEW KIND OF CONVERSATION</div>
+          <h1>Hey there.<br/><em>I'm Mira.</em></h1>
+          <p>I'm glad you're here. We can talk about your day, explore an idea, solve a problem, or just see where the conversation goes.</p>
+          <div class="suggestions">
+            <button class="suggestion">☀️ <span>Help me start my day</span></button>
+            <button class="suggestion">💭 <span>I have something on my mind</span></button>
+            <button class="suggestion">✨ <span>Tell me something interesting</span></button>
+          </div>
+        </div>
+        <div class="messages" id="messages" aria-live="polite"></div>
+      </div>
+
+      <div class="composer-wrap">
+        <form class="composer" id="chatForm">
+          <textarea id="messageInput" rows="1" placeholder="Write what's on your mind..." aria-label="Your message"></textarea>
+          <button class="send-button" id="sendButton" type="submit" aria-label="Send message">↑</button>
+        </form>
+        <div class="disclaimer">Mira is an AI, not a person. Be thoughtful about sharing private information.</div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
